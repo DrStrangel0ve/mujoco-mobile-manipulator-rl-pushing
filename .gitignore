@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+artifacts/*
+!artifacts/README.md
+!artifacts/training_metrics.json
+!artifacts/eval_metrics.json
+!artifacts/training_curve.csv
+!artifacts/training_curve.png
+!artifacts/eval_episode.gif
+!artifacts/dqn_policy.pt

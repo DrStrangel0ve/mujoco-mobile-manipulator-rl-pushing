@@ -1,0 +1,9 @@
+{
+  "episodes": 80,
+  "success_rate": 0.7,
+  "mean_reward": 7.8075,
+  "mean_steps": 50.44,
+  "mean_final_cube_target_error_m": 0.1924,
+  "device": "cpu",
+  "training_episodes": 450
+}
