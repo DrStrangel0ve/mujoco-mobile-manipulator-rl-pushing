@@ -11,3 +11,5 @@ artifacts/*
 !artifacts/training_curve.png
 !artifacts/eval_episode.gif
 !artifacts/dqn_policy.pt
+!artifacts/eval_still.png
+!artifacts/portfolio_hero.png

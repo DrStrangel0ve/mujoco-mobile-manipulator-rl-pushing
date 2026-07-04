@@ -4,6 +4,8 @@ A compact MuJoCo robotics/RL project where a planar mobile pusher learns to move
 
 This is designed as the fast RL counterpart to the Isaac Sim warehouse project: Isaac proves high-fidelity multi-sensor robotics, while this project proves custom environment design, contact-rich simulation, domain randomization, and a learned control policy.
 
+![MuJoCo DQN pushing overview](artifacts/portfolio_hero.png)
+
 ## Project Goal
 
 Train a learned policy that drives robot action in MuJoCo:
@@ -22,6 +24,7 @@ python -m pytest -q
 python scripts\train_dqn.py --episodes 200 --eval-episodes 40 --seed 7
 python scripts\evaluate_policy.py --policy artifacts\dqn_policy.pt --episodes 50 --seed 100
 python scripts\render_episode.py --policy artifacts\dqn_policy.pt --output artifacts\eval_episode.gif
+python scripts\render_portfolio_images.py --policy artifacts\dqn_policy.pt --seed 100
 ```
 
 ## Current Artifacts
@@ -34,6 +37,8 @@ After training, the scripts write:
 - `artifacts/training_metrics.json`
 - `artifacts/eval_metrics.json`
 - `artifacts/eval_episode.gif`
+- `artifacts/eval_still.png`
+- `artifacts/portfolio_hero.png`
 
 ## Current Results
 
@@ -50,6 +55,12 @@ The current checked-in policy was trained for 450 episodes on the CPU-safe local
 ![Training curve](artifacts/training_curve.png)
 
 ![Evaluation episode](artifacts/eval_episode.gif)
+
+## Visual Tour
+
+The still below is rendered directly from MuJoCo using the checked-in policy. It gives the repo a quick physical read: blue pusher, orange cube, green target, and a bounded contact arena.
+
+![MuJoCo evaluation still](artifacts/eval_still.png)
 
 ## Why This Is Internship-Legit
 

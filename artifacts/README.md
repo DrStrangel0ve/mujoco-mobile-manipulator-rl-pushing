@@ -10,3 +10,5 @@ The curated public artifacts are:
 - `training_metrics.json`
 - `eval_metrics.json`
 - `eval_episode.gif`
+- `eval_still.png`
+- `portfolio_hero.png`
